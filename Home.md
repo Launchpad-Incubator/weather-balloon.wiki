@@ -1,4 +1,3 @@
-# Home
 Welcome to the weather balloon project wiki! If there is any information you would like to share, put it here on an appropriate page! This can 
 include:
 * Components and Sourcing
