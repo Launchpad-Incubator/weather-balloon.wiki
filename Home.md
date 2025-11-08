@@ -4,6 +4,6 @@ include:
 * Useful Resources
 * Rules and Regulations
 * Data Gathering
-* Nearby Launches
+* [Nearby Launches](https://github.com/Launchpad-Incubator/weather-balloon/wiki/Atmospheric-Science)
 
 Feel free to add new categories and ask any and all questions!
