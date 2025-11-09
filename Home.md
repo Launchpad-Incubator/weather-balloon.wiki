@@ -6,5 +6,6 @@ include:
 * Rules and Regulations
 * Data Gathering
 * [Dallas Area Launches](https://github.com/Launchpad-Incubator/weather-balloon/wiki/Dallas-Area-Launches)
+* Or [something new](https://github.com/Launchpad-Incubator/weather-balloon/wiki/_new)!
 
 Feel free to add new categories and ask any and all questions!
