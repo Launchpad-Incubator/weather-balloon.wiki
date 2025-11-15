@@ -5,6 +5,7 @@ include:
 * Useful Resources
 * Rules and Regulations
 * Data Gathering
+* [Preliminary Design](https://github.com/Launchpad-Incubator/weather-balloon/wiki/Preliminary-Design)
 * [Dallas Area Launches](https://github.com/Launchpad-Incubator/weather-balloon/wiki/Dallas-Area-Launches)
 * Or [something new](https://github.com/Launchpad-Incubator/weather-balloon/wiki/_new)!
 
